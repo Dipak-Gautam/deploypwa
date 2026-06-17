@@ -5,6 +5,10 @@ export default function Home() {
       <div className="text-xs font-semibold text-gray-500">
         This is the test pwa template provided by dipak gautam
       </div>
+      <div className="text-xs text-red-500 font-medium">
+        Note: these seems a problem in th template please consider using older
+        versions{" "}
+      </div>
     </div>
   );
 }
